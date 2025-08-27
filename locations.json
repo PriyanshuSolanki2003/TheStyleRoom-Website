@@ -1,0 +1,21 @@
+[
+    {
+      "city": "Bhopal",
+      "address": "123, New Market, Bhopal, Madhya Pradesh",
+      "contact": "+91-9876543210",
+      "timings": "10:00 AM - 9:00 PM"
+    },
+    {
+      "city": "Indore",
+      "address": "456, MG Road, Indore, Madhya Pradesh",
+      "contact": "+91-8765432109",
+      "timings": "10:00 AM - 8:30 PM"
+    },
+    {
+      "city": "Jabalpur",
+      "address": "789, Napier Town, Jabalpur, Madhya Pradesh",
+      "contact": "+91-7654321098",
+      "timings": "11:00 AM - 9:00 PM"
+    }
+  ]
+  

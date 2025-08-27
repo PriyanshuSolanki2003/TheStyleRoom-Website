@@ -1,0 +1,661 @@
+/* 🌟 Global Styles */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sacramento&display=swap');
+
+
+* {
+    box-sizing: border-box !important;
+    max-width: 100vw;
+  }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #fdf7f2; /* Fabric-inspired light texture */
+    color: #333;
+}
+
+/* 🧶 Pink Silk Navbar (Grid mein change) */
+.navbar {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 15px 50px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-links a {
+    color: #FAF9F6; /* White */
+    text-decoration: none;
+    font-family: "Playfair Display";
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 10px;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+
+/* Logo Styling */
+.navbar .logo {
+    font-size: 3rem;
+    font-family: "Great Vibes";
+    color: #FFF9C4;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar Links */
+.navbar a {
+    text-decoration: none;
+    font-family: "Playfair Display";
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #FAF9F6;
+    padding: 10px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Link Hover Animation */
+.navbar a:hover {
+    color: #FFD700;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #FFD700;
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* Interactive Hover Effect */
+.navbar:hover {
+    background: linear-gradient(135deg, #2a5298, #1e3c72);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.hamburger {
+    position: relative; /* make it layered */
+    z-index: 10000; /* bring on top */
+    color: #FFF; /* white icon */
+    cursor: pointer; /* Dark blue shade */
+}
+
+
+/* 🎯 Hero Section */
+#hero {
+    height: 100vh;
+    background: url('images/hero-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* 🧵 Denim Text Style */
+.content h1 {
+    margin-top: -100px;
+    font-size: 4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: url('images/denim.png') center/cover; /* Denim texture image */
+    color: #2a3742; /* Dark Denim Blue */
+    -webkit-background-clip: text; 
+    background-clip: text; 
+    color: transparent; /* Text ko texture me convert karta hai */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+}
+
+
+.content p {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: url('images/denim.png') center/cover; /* Denim texture image */
+    color: #2a3742; /* Dark Denim Blue */
+    -webkit-background-clip: text; 
+    background-clip: text; 
+    color: transparent; /* Text ko texture me convert karta hai */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+
+}
+
+.btn {
+    display: block;
+    margin: 20px auto; /* Centering */
+    padding: 10px 20px;
+    background-color: #1d4ed8;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ff5f6d; /* Coral Accent */
+}
+.load-more {
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block; /* Center alignment */
+}
+
+
+/* 👕 Product Showcase */
+#gallery {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.product-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; /* Image ko crop karke perfect fit karega */
+    border-radius: 10px;
+}
+
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card h3 {
+    margin: 1rem 0;
+}
+
+/* 📍 Store Locations */
+#locations {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #a2cffe, #e0f7ff);
+    color:#4a4a4a;
+}
+
+.location-grid {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.location-card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.location-card:hover {
+    transform: scale(1.1);
+}
+
+/* 📧 Contact Section */
+#contact {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 1rem;
+    margin: 1rem 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+button {
+    padding: 1rem 2rem;
+    background: #5a189a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #ff5f6d;
+}
+
+/* 📌 Footer */
+footer {
+    padding: 2rem;
+    text-align: center;
+    background: #222;
+    color: white;
+}
+/* 🧵 Cotton Fabric Button */
+.cta-button {
+    font-size: 1.5rem;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px; /* Thoda soft corner look */
+    background: url('images/cotton.png') center/cover; /* Cotton texture */
+    color: #1A2A44; /* Soft greyish-black text for contrast */
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+    text-decoration: none;
+}
+
+/* 🖱️ Hover Effect */
+.cta-button:hover {
+    transform: scale(1.05); /* Button thoda zoom hoga */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+}
+img {
+    max-width: 100%; /* Image ko container se bahar mat jaane do */
+    height: auto; /* Proportion maintain rakho */
+}
+.end-message {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1d4ed8;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+
+@keyframes fadeInOut {
+    0% { opacity: 0; }
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+
+
+/* Hero Section */
+/* Hero Section */
+#hero {
+    margin-top: -130px;
+    position: relative;
+    height: 100vh;
+    overflow: hidden; 
+}
+
+/* Carousel Fullscreen */
+#carouselHero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Carousel stays on top */
+}
+
+/* Hero Content (Fade-in Effect) */
+/* Hero Content (Center in Carousel) */
+.hero-content {
+    
+    z-index: 10; /* Upar rakhne ke liye */
+    color: white; /* Text visible rahe */
+  justify-content: center;
+    margin-top: -250px;
+    
+    
+}
+/* Footer Styling */
+.footer-section {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 20px;
+    text-align: center;
+    color: #FAF3E0;
+}
+
+.footer-content p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.footer-links,
+.social-media {
+    margin-top: 10px;
+}
+
+.footer-links a,
+.social-media a {
+    text-decoration: none;
+    color: #FAF3E0;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.social-media a img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-links a:hover,
+.social-media a:hover {
+    color: #FAF3E0;
+}
+
+
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+
+
+
+
+
+
+
+/* Mobile Friendly (Choti Screen) */
+@media (max-width: 768px) {
+    .nav-links a {
+        color: #1e3c72; /* Dark blue for mobile drawer */
+      }
+    
+      .nav-links.active a:hover {
+        color: #ff5f6d; /* Optional hover color for mobile */
+      }
+    .navbar {
+        grid-template-columns: 1fr auto; /* Responsive grid */
+    }
+
+    .nav-links {   
+        position: fixed;
+        margin-top: 30px;
+        top: 0;
+        right: -100%;
+        width: 50%;
+        height: 30vh;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding: 2rem;
+        transition: right 0.5s ease-in-out;
+        z-index: 9999;
+        color: #191970;
+    }
+    .nav-links a {
+        color: #1e3c72;
+        font-size: 1.5rem;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+    .nav-links.active {
+        right: 0;
+      }
+      .nav-links.active a {
+        color: #191970; /* Dark blue text */
+    }
+        
+    }
+    
+
+    .hamburger {
+        display: block;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+  background-color: #1e3c72;
+  padding: 10px 14px;
+  border-radius: 8px;
+  z-index: 10000;
+  position: relative; /* Sirf mobile view me dikhai de */
+    }
+    .brand-name {
+        font-size: 2rem; /* Font chhota karo */
+    }
+
+    .hero-section {
+        flex-direction: column; /* Items ko stack karo */
+        text-align: center; /* Text center karo */
+    }
+
+
+/* Desktop (Badi Screen) */
+@media (min-width: 1200px) {
+    .brand-name {
+        font-size: 4rem; /* Font bada karo */
+    }
+    button {
+        font-size: 1rem; /* Mobile pe thoda chhota */
+    }
+}
+/* Body aur HTML ka overflow hatana */
+html, body {
+    overflow-x: hidden; /* Horizontal scrolling band karo */
+    max-width: 100%; /* Screen ke bahar na nikle */
+}
+
+/* Base nav styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+  }
+  
+  /* Hamburger visible on small screens */
+  .hamburger {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  
+  /* Hide nav links on small screens */
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .hamburger {
+      display: block;
+    }
+  
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      background-color: #fff; /* ya tumhara nav background */
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      padding: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      z-index: 10;
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  }
+  
+
+  .policy-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    color: #333;
+  }
+  .policy-container h1, .policy-container h2 {
+    color: #2b3a67;
+  }
+
+  /* Hide mobile logo by default */
+.mobile-only {
+    display: none;
+  }
+  
+  /* Show carousel by default */
+  .desktop-only {
+    display: block;
+  }
+  
+  /* ✅ Mobile view styling */
+  @media (max-width: 768px) {
+    .desktop-only {
+      display: none; /* Carousel chhup jaye */
+    }
+  
+    .mobile-only.logo-hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background-color: #001f3f; /* Optional: Dark royal blue */
+    }
+  
+    .mobile-only.logo-hero img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      object-fit: contain;
+    }
+  }
+  .fade-in {
+    animation: fadeIn 1s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .retail-wholesale-section {
+    background-color: #f0f8ff;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .retail-wholesale-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #003366;
+  }
+  
+  .retail-wholesale-section p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #444;
+  }
+  
+  .retail-wholesale-options {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .option-card {
+    background-color: #fff;
+    border: 2px solid #d3d3d3;
+    border-radius: 16px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    width: 320px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .option-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .option-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+  
+  .option-card h3 {
+    color: #0077b6;
+    margin-bottom: 10px;
+  }
+  
+  .option-card p {
+    font-size: 1rem;
+    color: #555;
+  }
+  @media (max-width: 768px) {
+    .retail-wholesale-options {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .option-card {
+      width: 90%;
+    }
+  
+    .retail-wholesale-section h2 {
+      font-size: 2rem;
+    }
+  
+    .retail-wholesale-section p {
+      font-size: 1rem;
+      padding: 0 10px;
+    }
+  }
+    
+  

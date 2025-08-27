@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>The Style Room – Trendy Fashion at Affordable Prices</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- 🌟 Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">The Style Room</div>
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        <ul class="nav-links">
+          
+          <li><a href="#gallery">Collection</a></li>
+          <li><a href="#locations">Stores</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+    <!--  Hero Section -->
+    <section id="hero">
+      <!-- 🎯 Hero Section Carousel -->
+
+       <!-- Carousel Background -->
+       <div id="carouselExampleAutoplaying" class="carousel slide desktop-only" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/The style room present.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="images/The style room present 2.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="images/The style room present 3.png" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div class="mobile-only logo-hero">
+        <img src="images/logoinspect.png" alt="The Style Room Logo" class="img-fluid fade-in"/>
+      </div>
+            
+    </section>
+    <section>
+<!--  Hero Section content-->
+<div class="content">
+    <center> <h1>Fashion That Defines You</h1>
+     <p>Explore the latest trends at prices you'll love.</p></center>
+     
+ </div>
+    </section>
+
+    <!-- 👕 Product Showcase -->
+    <section id="gallery">
+        <h2>New Arrivals</h2>
+        <div class="gallery-container">
+            <!-- JSON data se products yahan dynamically load honge -->
+        </div>
+    </section>
+    <section id="retail-wholesale" class="retail-wholesale-section">
+      <h2>Retail & Wholesale</h2>
+      <p>We proudly cater to both fashion enthusiasts and business partners. Whether you're shopping for yourself or buying in bulk, The Style Room is your one-stop destination.</p>
+      
+      <div class="retail-wholesale-options">
+        
+        <!-- Retail Card -->
+        <div class="option-card">
+          <img src="images/retailer.png" alt="Retail Fashion" class="option-image" />
+          <h3>Retail</h3>
+          <p>Find stylish pieces for everyday wear. Explore our trendy collection designed for individual shoppers who love fashion and affordability.</p>
+        </div>
+    
+        <!-- Wholesale Card -->
+        <div class="option-card">
+          <img src="images/wholeseller.png" alt="Wholesale Buyers" class="option-image" />
+          <h3>Wholesale</h3>
+          <p>Partner with us for bulk orders at competitive prices. Perfect for shop owners and resellers who want access to the latest trends in bulk.</p>
+        </div>
+    
+      </div>
+    </section>
+
+    <!-- 📍 Store Locations -->
+    <section id="locations">
+        <h2>Find Us in Bhopal</h2>
+        <div class="location-grid">
+            <div class="location-card">MP Nagar</div>
+            <div class="location-card">Arera Colony</div>
+            <div class="location-card">Kolar Road</div>
+            <div class="location-card">New Market</div>
+        </div>
+    </section>
+
+    <!-- 📧 Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form action="contact_form_handler.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Your Name" name ="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Your Email" name ="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" placeholder="Your Message" rows="4" name ="message"required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- 📌 Footer -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <p>© 2025 The Style Room | All Rights Reserved</p>
+    
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                
+            </div>
+    
+            <div class="social-media">
+                <a href="https://facebook.com" target="_blank">
+                    <img src="images/Facebook_icon.png" alt="Facebook">
+                </a>
+                <a href="https://instagram.com" target="_blank">
+                    <img src="images/insta-icon.png" alt="Instagram">
+                </a>
+                <a href="https://twitter.com" target="_blank">
+                    <img src="images/twitter-icon.png" alt="Twitter">
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+
+
+<script src="loadData.js" defer>
+     
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+    event.preventDefault(); // Default submission roko
+
+    // Form data collect karo
+    const formData = new FormData(this);
+
+    // AJAX Request (Asynchronous)
+    fetch("contact_form_handler.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.text())
+    .then(data => {
+        // Message ko UI par dikhana
+        document.getElementById('responseMessage').innerHTML = "<p style='color: green;'>Message Sent Successfully!</p>";
+        this.reset(); // Form clear karo
+    })
+    .catch(error => {
+        document.getElementById('responseMessage').innerHTML = "<p style='color: red;'>Failed to Send Message!</p>";
+    });
+});
+
+
+</script>
+
+
+
+<!-- Bootstrap JS and Popper.js -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+
+
+</html>

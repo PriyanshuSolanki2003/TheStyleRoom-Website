@@ -1,0 +1,16 @@
+{
+  "products": [
+      { "name": "Urban Wave Polo T-Shirts", "image": "images/5.jpeg", "price": 299, "description": "Trendy, textured polo tees for a bold casual look." },
+      { "name": "Rib T-shirt", "image": "images/4.jpeg", "price": 399, "description": "Effortless comfort meets premium style in this must-have rib t-shirt." },
+      { "name": "Track Pants", "image": "images/3.jpeg", "price": 2499, "description": "Sporty style and everyday comfort combine in these versatile Nike track pants." },
+      { "name": "Denim Cargo Lowers", "image": "images/2.jpeg", "price": 1299, "description": "Rugged style meets everyday comfort in these versatile denim cargo lowers." },
+      { "name": "Levi's Pants", "image": "images/1.jpeg", "price": 2999, "description": "Classic Levi's comfort meets modern style in these essential drawstring pants." },
+      { "name": " Polo Shirt", "image": "images/6.jpeg", "price": 1199, "description": "Elevate your casual style with this modern, color-blocked polo shirt." },
+      { "name": "Black Long-Sleeved shirt", "image": "images/7.jpeg", "price": 3499, "description": "Edgy details meet everyday comfort in this black long-sleeve with a unique pocket." },
+      { "name": "Dimond Trousers", "image": "images/9.jpeg", "price": 3999, "description": "Sharp style meets all-day comfort in these classic Black Dimond formal trousers." },
+      { "name": "M&S long-sleeve shirts", "image": "images/10.jpeg", "price": 1799, "description": "Elevate your wardrobe with these classic M&S long-sleeve shirts, perfect for any occasion." },
+      { "name": "Men's Trousers", "image": "images/11.jpeg", "price": 899, "description": "Effortless style and all-day comfort meet in these versatile men's trousers." },
+      { "name": "Linen Shirt & Trouser Set", "image": "images/12.jpeg", "price": 1499, "description": "Effortless summer style with this Singh and Brothers linen stripe shirt and coordinating trouser set." },
+      { "name": "Men's Formal Shirts", "image": "images/13.jpeg", "price": 1999, "description": "Sharp and sophisticated, these men's formal shirts add a touch of class to any look." }
+  ]
+}
